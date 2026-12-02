@@ -38,65 +38,146 @@
     <div class="main">
         <div class="main__container">
             <div class="main__content">
-                <h1> Ella Hodgkin's Portfolio</h1>
-                <h2> Here's a bit about me:</h2>
-                <p> I am a Physics with Astrophysics graduate, achieving a 2.2 BSc with Honours. <br>
-                    I work with Python and JavaScript, and I have built a full-stack table reservation system 
-                    using Node.js, Express and PostgreSQL. <br>
-                    I worked full-time at a cafe/bar called Cured for 2 years, where I was promoted to General Manager after just 9 months
+                <h1> Hi, I'm Ella!</h1>
+                <h2> Physics graduate and bar manager turned developer, looking for my first role in tech! </h2>
+                <p> This portfolio is an active learning project, so it's updated regularly. <br>
+                    The aim is to give you some insights into my background and allow you to get to know me a bit better. <br>
+                    If you're just looking for some quick evidence of my coding skills, you can check out <a href="https://github.com/ellahodgkin/Table.Reservation.System"> my full-stack project on GitHub.</a>
                 </p>
             </div>
             <div class="main__img--container">
                 <img src="IMG_1354.jpeg" alt="Photo of Ella Hodgkin" id="main__img">
+                <p class="image-caption"> (I liked to match the furniture at Cured 😁) </p>
             </div>
         </div>
     </div>
+
+
+    <!-- Insert button to choose formal cv-like overview or casual chatty overview -->
+
+    <div class="chatty-formal-buttons-container">
+        <button id="chatty-button" class="buttons"> A more casual overview </button>
+        <button id= "formal-button" class="buttons"> Prefer a CV-style skim read </button>
+    </div>
+
 
     <!--  SUB BODY-->
-    <div class="sub">
-        <div class="sub__container">
-            <div class="sub__content">
-                <h1> A more detailed background:</h1>
-                <h2> Employment:</h2>
+    <div id="chatty-card">
+        <div class="sub">
+            <div class="sub__container">
+                <div class="sub__content">
+                    <h1> My Highlights:</h1>
 
-                <p class="cured"> 
-                    <strong> Cured Bingham: (August 2024-September 2026)</strong>
-                </p>
+                    <div class="chat-card">
+                        <h2> 🍸 The bar bit:</h2>
 
-                <ul class="cured">
-                    <li>Promoted from bartender to <strong>General Manager</strong> within 9 months, reflecting strong leadership and operational skills.</li>
-                    <li>Oversee daily operations including staff scheduling, training and performance management of the team.</li>
-                    <li>Manage stock control, supplier relations, and ordering to ensure smooth and cost-efficient operations.</li>
-                    <li>Trusted with full financial responsibility, including cashing up, stock ordering, and analysing weekly sales performance.</li>
-                </ul>
+                        <p class="cured cured-title"> 
+                            <strong> Cured Bingham: </strong>
+                        </p>
 
-                <h2> Education: </h2>
+                        <ul class="cured">
+                            <li>I started at Cured as a part-time bartender, from August 2024 to April 2025. </li>
+                            <li>In April 2025 I was promoted to be <strong>General Manager</strong>, with no handover from the previous manager.</li>
+                            <li>Day to day I was responsible for staffing, stock, events, and all aspects of the bar's operations.</li>
+                            <li>Behind the scenes I monitored staff productivity, business performance, analysed weekly sales and was trusted with full financial responsibility.  </li>
+                            <li>When I took over as manager there was no record-keeping for the numbers behind the business. I was recalculating profit margins by hand whenever a stock price changed or when deciding menu prices. 
+                                This quickly got repetitive, so I created a spreadsheet that calculated profit margins for me, saving me so much time! </li>
+                            <li>I left the role in September 2026, with the aim of pursuing a career in tech.</li>
+                        </ul>
+                    </div>
 
-                <p class="uni"> 
-                    <strong>Newcastle University (September 2021 – June 2024). Achieved a 2.2 BSc with Honours in
-                    Physics with Astrophysics: </strong>
-                </p>
+                    <div class="chat-card">
+                        <h2> 🔭 The physics bit:</h2>
 
-                <ul class="uni">
-                    <li>Relevant modules included: Scientific Computation with Python, Advanced Astronomy, and Radiative Transfer and High Energy Astrophysics.</li>
-                    <li>Undertook a 20-credit project titled “Constraining Cosmological Parameters via Cosmic Chronometers through Markov Chain Monte Carlo Analysis” and achieved a 2.1.</li>
-                    <li>Team leader of a group project, responsible for ensuring deadlines were met and individual performances were to a high standard.</li>
-                    <li><a href="project.html">Read more about the dissertation.</a></li>
-                </ul>
+                        <p class="uni"> 
+                            <strong> Newcastle University:</strong>
+                        </p>
 
-                <p class="college">
-                    <strong>Toot Hill School/College (September 2014 – August 2021)</strong> 
-                </p>
+                        <ul class="uni">
+                            <li>I graduated in 2024 with a BSc in Physics with Astrophysics.</li>
+                            <li>My favourite modules were Scientific Computation with Python, Advanced Astronomy, and Radiative Transfer and High Energy Astrophysics.</li>
+                            <li>For my final-year <a href="project.html">dissertation</a> I chose a project that focused on using Python to analyse astronomical data and estimate cosmological parameters, such as the expansion rate of the universe. </li>
+                            <li>Also in third-year, I completed a group project, for which I was nominated as the team leader, responsible for ensuring we met deadlines and the project was completed to a high standard.</li>
+                        </ul>
+                    </div>
 
-                <ul class="college">
-                    <li>3 A Levels: Maths (A*), Physics (A), Psychology (A), EPQ (B).</li>
-                    <li>9 GCSEs: 1 (9), 3 (8s), 3 (7s), 1 (6), 1 (4). Specifically: Maths (8) and English Language (6).</li>
-                </ul>
+                    <div class="chat-card">
+                        <h2> 💻 The coding bit:</h2>
 
+                        <p>
+                            Physics is where I discovered coding, and the bar is where I learnt what real problems look like.
+                            My <a href="reservation.html">Table Reservation System</a> is where the two meet. I built it because
+                            I wanted a project to learn through that wasn't a traditional YouTube tutorial follow-along.
+                            I had a genuine problem to solve and had hands-on experience that meant I knew what features a system like this would need.
+                        </p>
+
+                        <p>
+                            I'm now looking for my first role in tech, ideally somewhere I can continue to develop my skills in a supportive environment.
+                            If you'd like to see what I've built so far, the <a href="tech.html">projects page</a> is the best place to start.
+                        </p>
+                    </div>
+
+                    <div class="chat-card">
+                        <h2> 👟 The hobbies bit:</h2>
+
+                        <p>
+                            Outside of work, I enjoy going to the gym. In 2024 I completed a mixed doubles Hyrox (a fitness race involving running and functional workout stations) which was a huge achievement!
+                            I love to read and I'm always looking for new book recommendations. 
+                            I have to choose wisely when to start a new book, as I have a habit of not being able to put it down once I start.
+                        </p>
+                    </div>
+
+                </div>
             </div>
         </div>
     </div>
 
+    <div id="formal-card">
+        <div class="sub">
+            <div class="sub__container">
+                <div class="sub__content">
+                    <h1> An Overview of my education and experiences:</h1>
+                    <h2> Employment:</h2>
+
+                    <p class="cured"> 
+                        <strong> Cured Bingham: (August 2024-September 2026)</strong>
+                    </p>
+
+                    <ul class="cured">
+                        <li>Promoted from bartender to <strong>General Manager</strong> within 9 months, reflecting strong leadership and operational skills.</li>
+                        <li>Oversaw daily operations including staff scheduling, training and performance management of the team.</li>
+                        <li>Managed stock control, supplier relations, and ordering to ensure smooth and cost-efficient operations.</li>
+                        <li>Trusted with full financial responsibility, including cashing up, stock ordering, and analysing weekly sales performance.</li>
+                    </ul>
+
+                    <h2> Education: </h2>
+
+                    <p class="uni"> 
+                        <strong>Newcastle University (September 2021 – June 2024). Achieved a 2.2 BSc with Honours in
+                        Physics with Astrophysics: </strong>
+                    </p>
+
+                    <ul class="uni">
+                        <li>Relevant modules included: Scientific Computation with Python, Advanced Astronomy, and Radiative Transfer and High Energy Astrophysics.</li>
+                        <li>Undertook a 20-credit project titled “Constraining Cosmological Parameters via Cosmic Chronometers through Markov Chain Monte Carlo Analysis” and achieved a 2.1.</li>
+                        <li>Team leader of a group project, responsible for ensuring deadlines were met and individual performances were to a high standard.</li>
+                        <li><a href="project.html">Read more about the dissertation.</a></li>
+                    </ul>
+
+                    <p class="college">
+                        <strong>Toot Hill School/College (September 2014 – August 2021)</strong> 
+                    </p>
+
+                    <ul class="college">
+                        <li>3 A Levels: Maths (A*), Physics (A), Psychology (A), EPQ (B).</li>
+                        <li>9 GCSEs: 1 (9), 3 (8s), 3 (7s), 1 (6), 1 (4). Specifically: Maths (8) and English Language (6).</li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
 
     <footer class="footer">
     <div class="footer__container">

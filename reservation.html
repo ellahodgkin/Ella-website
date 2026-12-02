@@ -44,13 +44,16 @@
         <div class="left__container">
 
             <div class="project__image__container">
-                <img src="admin_booking_page.png" alt="Screenshot of the table reservation system" class="project__image">
+                <figure class="reservation__figure">
+                    <img src="admin_booking_page.png" alt="Screenshot of the table reservation system" class="project__image">
+                    <figcaption class="image-caption"> (Guess my favourite colour🌸) </figcaption>
+                </figure>
             </div>
         </div>
         <div class="right__container">
             <strong>Technologies used:</strong> <br>Node.js, Express, PostgreSQL, JavaScript, HTML and CSS. <br>
-            <strong>Type of project: </strong><br>Solo, relevant to bar manager job.<br>
-            <strong>Status:</strong><br>Core features built: full create, read, update and delete (CRUD) for bookings, overlap checking, timezone handling and an admin view.<br>
+            <strong>Type of project: </strong><br>Solo, built from my experience as a bar manager.<br>
+            <strong>Status:</strong><br>Core features built: full CRUD functionality, overlap checking with automatic table allocation, an interactive admin view with a calendar display, and authorisation.<br>
         </div>
     </div>
 
@@ -58,31 +61,76 @@
 
     <div class="project__sub__container">
         <div class="project__description">
-            <h2>What the project does</h2>
+            <h2>Why a table reservation system?</h2>
+            <p>
+                Whilst I was General Manager at Cured the only way we took bookings was an email to the owner, a message on social media, or walking in and talking to us.
+                Bookings were then managed by a hand written diary and reminders on my phone.
+                This inspired me to create a more efficient system for managing reservations.
+            </p>
+
+            <h2>What the project does:</h2>
             <p>
                 Customers choose a date and time, and the system checks whether a table is free for that slot. If one is, they can make a booking.
                 An admin view lets the venue see and manage all reservations.
             </p>
-            <p>
-                I started this because of my job as a bar manager. Bookings are the kind of problem I deal with at work, so I wanted to build something I could test against real needs.
-            </p>
 
-            <h2>What I built</h2>
+            <h2>What I built:</h2>
             <ul>
                 <li>A back end in <strong>Node.js and Express</strong> that handles requests for creating, viewing, editing and cancelling bookings.</li>
                 <li>A <strong>PostgreSQL</strong> database that stores tables and reservations.</li>
-                <li><strong>Booking overlap logic</strong>, so the same table can't be booked twice for overlapping times.</li>
-                <li><strong>Timezone handling</strong>, so booking times stay correct wherever they are stored or displayed.</li>
+                <li><strong>Booking overlap logic</strong>, so the same table can't be booked twice at the same time.</li>
                 <li>An <strong>admin view</strong> where the venue can see and manage every reservation.</li>
+                <li>A <strong>calendar view</strong> of reservations, so the venue can see at a glance how busy they are on any given day.</li>
+                <li>A <strong>table view</strong> of reservations, so the venue can see which bookings are next on which tables. If the booking is that day it is highlighted in green.</li>
+                <li><strong>Authorisation</strong> so only the venue can access the admin view. I used bcrypt for password hashing. </li>
+                <li><strong>Statistics</strong> on how many bookings and guests there are, with the option to filter for any day, week, month or all time.</li>
+                <li><strong>Automatic table allocation</strong> determined by the system based on availability and party size. It picks the smallest available table that can accommodate the party.</li>
             </ul>
+
+            <h2>The tricky bit:</h2>
+            <p>
+                The calendar display was definitely the trickiest bit. Whilst I could've just used a library to handle the calendar view, I wanted to create something custom that fit exactly what I needed.
+                This meant building the calendar from scratch using just HTML, CSS and JavaScript. It positions the bookings on the calendar, has a date selection feature, and a "now" line to easily see the current time.
+                My goals for this view in the future are to be able to click on a booking to expand a section and see the full booking details, increasing interactivity and usability.
+            </p>
+
+            <h2>What's next?</h2>
+            <p>
+                Up next I want to learn how to test my code more effectively and clean up my code so that it is more modular and easier to maintain.
+            </p>
         </div>
+
+        <!-- SCREENSHOTS AND LINKS -->
+
         <div class="project__links">
+
             <h2>Screenshots</h2>
+
             <div class="screenshot__grid">
-                <img src="admin_booking_page.png" alt="Screenshot of the admin booking page" class="project__screenshot">
-                <img src="booking_made.png" alt="Screenshot of the customer booking page" class="project__screenshot">
-                <img src="bookings_list.png" alt="Screenshot of the admin bookings list" class="project__screenshot">
-                <img src="calendar_view.png" alt="Screenshot of the admin calendar view" class="project__screenshot">
+                <figure>
+                    <img src="admin_login_page.png" alt="Screenshot of the admin login page" class="project__screenshot">
+                    <figcaption>The login: only the venue gets past this.</figcaption>
+                </figure>
+                <figure>
+                    <img src="admin_booking_page.png" alt="Screenshot of the admin booking page" class="project__screenshot">
+                    <figcaption>The admin page: every reservation, with edit and delete.</figcaption>
+                </figure>
+                <figure>
+                    <img src="customer_booking.png" alt="Screenshot of the customer booking page" class="project__screenshot">
+                    <figcaption>What customers see: pick a date, time and party size.</figcaption>
+                </figure>
+                <figure>
+                    <img src="table_view.png" alt="Screenshot of the admin table view" class="project__screenshot">
+                    <figcaption>Table view: who's next on each table, with today's bookings in green.</figcaption>
+                </figure>
+                <figure>
+                    <img src="calendar_view.png" alt="Screenshot of the admin calendar view" class="project__screenshot">
+                    <figcaption>The calendar, built from scratch, with a "now" line.</figcaption>
+                </figure>
+                <figure>
+                    <img src="reservation_stats.png" alt="Screenshot of the reservation statistics page" class="project__screenshot">
+                    <figcaption>Statistics by day, week, month or all time.</figcaption>
+                </figure>
             </div>
 
             <h2>Links</h2>
@@ -92,6 +140,7 @@
         </div>
     </div>
 
+    <!-- FOOTER -->
 
     <footer class="footer">
     <div class="footer__container">

@@ -35,62 +35,123 @@
 
     <!-- MAIN BODY -->
 
-    <h1 class="project__header"> University Dissertation: </h1>
+    <h1 class="project__header">University Dissertation:</h1>
+
     <div class="line__description"> 
-        Constraining Cosmological parameters via cosmic chronometer data through building a Markov Chain Monte Carlo algorithm in Python.
+        Constraining cosmological parameters via cosmic chronometer data through building a Markov Chain Monte Carlo algorithm in Python.
     </div>
     
     <div class="project__hero__container">
         <div class="left__container">
-
             <div class="project__image__container">
-                <img src="project_pic.png" alt="Screenshot of the resulting plot" class="project__image">
+                <figure class="project__hero__figure">
+                    <img src="project_pic.png" alt="Corner plot showing the posterior distributions">
+                    <figcaption>(My plot displaying the results of the project)</figcaption>
+                </figure>
             </div>
         </div>
+
         <div class="right__container">
-            <strong>Technologies used:</strong> <br>Python (Matplotlib, NumPy). <br>
-            <strong>Type of project:</strong> <br>University Dissertation. <br>
-            <strong>Status:</strong> <br>Complete, graded 2:1. <br>
+            <strong>Technologies used:</strong><br>Python (NumPy, Matplotlib).<br>
+            <strong>Type of project:</strong><br>University Dissertation.<br>
+            <strong>Status:</strong><br>Complete, graded 2:1.<br>
+            <strong>What I was investigating:</strong><br>I wanted to estimate the best-fitting values of the expansion rate and the matter density of the universe.
         </div>
     </div>
 
-    <!--  SUB BODY-->
+    <!-- SUB BODY -->
 
-    <div class="project__sub__container">
+    <div class="project__sub__container diss__container">
         <div class="project__description">
-            <h2>What the project does</h2>
+            <h2>Why cosmology?</h2>
             <p>
                 The universe is expanding, and cosmologists describe how fast with a small set of numbers called cosmological parameters.
                 This project used measurements from "cosmic chronometers" (very old galaxies whose ages can be used to work out how fast the universe was expanding at different points in its past)
                 to find which values of those parameters fit the data best, and how certain we can be about them.
             </p>
+            <p>
+                I chose this topic because I enjoyed the combination of physics, maths and programming.
+            </p>
+
+            <h2>What I was trying to work out</h2>
+            <p>
+                I wanted to estimate two cosmological parameters: the current expansion rate of the universe (H₀) and its matter density (Ωm,0).
+                I used the flat ΛCDM model, a standard model of cosmology that includes dark energy and cold dark matter.
+                These parameters help us understand how the universe has evolved.
+            </p>
 
             <h2>What I built</h2>
             <ul>
                 <li>A <strong>Markov Chain Monte Carlo (MCMC)</strong> algorithm written in Python. MCMC is a method that takes many guided random steps through the possible parameter values, spending more time where the model fits the data better.</li>
-                <li>Code using <strong>NumPy</strong> for the calculations and <strong>Matplotlib</strong> for plotting the results.</li>
-                <!-- add details, e.g. which parameters you fitted, which model, how many data points -->
+                <li>Code using <strong>NumPy</strong> for the calculations, and <strong>Matplotlib</strong> and <strong>corner</strong> for plotting the results.</li>
+                <li>A <strong>likelihood function </strong>to measure how well different combinations of the two parameters fitted the observational data, taking measurement uncertainties into account.</li>
+                <li>Used a <strong>published dataset</strong> of a few dozen cosmic chronometer measurements, loaded into Python from a text file.</li>
+                <li><strong>Ran five MCMC chains</strong> from different starting points and used convergence checks to make sure they were reaching consistent results.</li>
+                <li>Generated <strong>trace plots and a corner plot </strong>to visualise how the algorithm behaved and the range of plausible parameter values.</li>
             </ul>
+
+            <h2>How I approached it</h2>
+            <p>
+                I started by researching the cosmological model and the cosmic chronometer data, before building the mathematical model and writing the MCMC algorithm from scratch.
+                I then ran the analysis with different settings, checked how well the chains converged and used the resulting plots to interpret the parameter estimates.
+            </p>
+
+            <h2>The tricky bit</h2>
+            <p>
+                The biggest challenge was making sure the algorithm was properly exploring the possible parameter values rather than getting stuck in one place.
+                To check this, I ran five chains from very different starting points and compared their results.
+                Seeing them all settle around the same values gave me confidence that the algorithm was working as intended.
+            </p>
 
             <h2>Results</h2>
             <p>
-                <!-- add the main result in 2 or 3 plain-English sentences, e.g. the values you found and how they compare with published values -->
+                I estimated the current expansion rate to be <strong>67.59 ± 3.5 km/s/Mpc</strong> and the matter density to be <strong>0.3361 ± 0.069</strong>.
+                Both results were close to those from the Planck satellite study, although my uncertainties were larger due to the smaller, noisier dataset.
+            </p>
+            <p>
+                I also achieved a Gelman-Rubin convergence statistic of 0.99999, indicating that my five chains had converged to consistent results.
+                Not bad for an algorithm I wrote myself!
             </p>
         </div>
+
+        <!-- SCREENSHOTS AND LINKS -->
+
         <div class="project__links">
+
             <h2>Screenshots</h2>
+
             <div class="screenshot__grid">
-                <img src="project_pic.png" alt="Plot from dissertation project" class="project__screenshot">
+                <figure>
+                    <img src="project_pic.png" alt="Plot from dissertation project" class="project__screenshot">
+                    <figcaption>Final results plot: the posterior distribution of the parameters.</figcaption>
+                </figure>
+                <figure>
+                    <img src="chronometer_data_copy.png" alt="Plot from dissertation project" class="project__screenshot">
+                    <figcaption>Chronometer data: the relationship between redshift and age.</figcaption>
+                </figure>
+                <figure>
+                    <img src="traceplot_copy.png" alt="Plot from dissertation project" class="project__screenshot">
+                    <figcaption>Trace plot: the evolution of the parameter values over time.</figcaption>
+                </figure>
+                <figure>
+                    <img src="traceplot_burninH0_copy.png" alt="Plot from dissertation project" class="project__screenshot">
+                    <figcaption>Trace plot (burn-in): the evolution of H₀ over time, focusing on the burn-in period.</figcaption>
+                </figure>
+                <figure>
+                    <img src="traceplot_burninM0_copy.png" alt="Plot from dissertation project" class="project__screenshot">
+                    <figcaption>Trace plot (burn-in): the evolution of Ωm,0 over time, focusing on the burn-in period.</figcaption>
+                </figure>
             </div>
 
-            <h2>Links</h2>
+
+            <!-- <h2>Links</h2>
             <ul>
-                <!-- TODO: replace # with the real links, or delete any that don't apply -->
-                <!-- <li><a href="#" target="_blank" rel="noopener">Code on GitHub</a></li>
-                <li><a href="#" target="_blank" rel="noopener">Dissertation (PDF)</a></li> -->
-            </ul>
+                <li><a href="[GITHUB_URL]" target="_blank" rel="noopener">Code on GitHub</a></li>
+            </ul> -->
         </div>
     </div>
+
+    <!-- FOOTER -->
 
     <footer class="footer">
     <div class="footer__container">
@@ -102,9 +163,6 @@
         </div>
     </div>
     </footer>
-
-
-
 
     <script src='script.js'></script>
 </body>

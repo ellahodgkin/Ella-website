@@ -38,7 +38,7 @@
 
     <h1 class="project__header"> Top Trumps Project: </h1>
     <div class="line__description"> 
-            An interactive top trumps game built using HTML, CSS and JavaScript.
+            My first JavaScript project. An interactive top trumps game built using HTML, CSS and JavaScript.
     </div>
     <div class="project__hero__container">
         <div class="left__container">
@@ -56,24 +56,47 @@
 
     <!--  SUB BODY-->
 
-    <div class="project__sub__container">
+    <div class="project__sub__container TT_container">
         <div class="project__description">
-            <h2>What the project does</h2>
+            <h2>Why Top Trumps?</h2>
             <p>
-                A playable Top Trumps card game in the browser. You pick a stat on your card and compete against the computer's card to see who wins the round.
+                I first created a top trumps game during my Code First Girls python course. When I began learning JavaScript I realised redoing a top trumps game would be a good way to learn, as I already understood the mechanics behind the game. 
+                It allowed me to introduce an API for fetching card data and implement more complex game logic.
             </p>
 
-            <h2>What I built</h2>
+            <h2>What I built:</h2>
             <ul>
                 <li>The game logic in <strong>JavaScript</strong>: dealing cards, comparing stats and deciding who wins each round.</li>
                 <li>The card layout and styling in <strong>HTML and CSS</strong>.</li>
-                <!-- add details, e.g. how many cards, how the computer picks a stat, how the game ends -->
             </ul>
         </div>
-        <div class="project__links">
+        <div class="project__links TT_links">
             <h2>Screenshots</h2>
             <div class="screenshot__grid">
-                <img src="top_trumps_pic.png" alt="Top Trumps screenshot" class="project__screenshot">
+                <figure>
+                    <img src="before_draw.png" alt="Before draw state" class="project__screenshot">
+                    <figcaption>Before draw: the initial state of the game.</figcaption>
+                </figure>
+                <figure>
+                    <img src="after_draw.png" alt="After draw state" class="project__screenshot">
+                    <figcaption>After draw: the state of the game after a card is drawn.</figcaption>
+                </figure>
+                <figure>
+                    <img src="player_won.png" alt="Player won state" class="project__screenshot">
+                    <figcaption>Player won: the state of the game when a player wins a round.</figcaption>
+                </figure>
+                <figure>
+                    <img src="draw.png" alt="Draw state" class="project__screenshot">
+                    <figcaption>Draw: the state of the game when a round is drawn.</figcaption>
+                </figure>
+                <figure>
+                    <img src="computer_won.png" alt="Computer won state" class="project__screenshot">
+                    <figcaption>Computer won: the state of the game when the computer wins a round.</figcaption>
+                </figure>
+                <figure>
+                    <img src="end_game.png" alt="End game state" class="project__screenshot">
+                    <figcaption>End game: the game automatically ends when someone reaches 5 points.</figcaption>
+                </figure>
             </div>
 
             <h2>Links</h2>
